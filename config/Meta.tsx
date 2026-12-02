@@ -5,7 +5,7 @@ export const siteConfig = {
   name: 'Kunj Detroja',
   title: 'Kunj Detroja Portfolio',
   description:
-    'Kunj Detroja is a Full Stack Developer building web, backend, and mobile products with React, Next.js, Node.js, and React Native.',
+    'Kunj Detroja is a Full Stack Developer in Ahmedabad building web and mobile products, LLM integrations, RAG workflows, and speech automation with React, Next.js, Node.js, and Python.',
   url: new URL(process.env.NEXT_PUBLIC_URL?.trim() || 'https://kunj.me').origin,
   ogImage: '/meta/opengraph-image.png',
   // Replace with your actual Google Search Console verification code
@@ -31,14 +31,18 @@ export const siteConfig = {
     'MERN stack',
     'Kunj Detroja developer',
     'Kunj Detroja portfolio',
+    'AI integration',
+    'Python',
+    'FastAPI',
+    'RAG',
   ],
 };
 
 export const pageMetadata: Record<string, PageMeta> = {
   // Home page
   '/': {
-    title: `Kunj Detroja - Full Stack Developer | Portfolio`,
-    description: `Kunj Detroja is a Full Stack Developer building web, backend, and mobile products. View portfolio, projects, and experience.`,
+    title: `Kunj Detroja - Full Stack Developer & AI Integration`,
+    description: `Kunj Detroja builds full-stack products, LLM integrations, RAG workflows, and speech automation. Based in Ahmedabad. Explore projects and experience.`,
     keywords: [
       'Kunj Detroja',
       'Full Stack Developer',

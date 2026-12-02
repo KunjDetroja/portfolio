@@ -39,6 +39,8 @@ const structuredData = {
       knowsAbout: [
         'React', 'Next.js', 'TypeScript', 'Node.js', 'PostgreSQL', 'MongoDB',
         'Redis', 'React Native', 'Expo', 'Full Stack Development',
+        'Python', 'FastAPI', 'Django', 'LLM Integration', 'Retrieval-Augmented Generation',
+        'pgvector', 'Speech-to-Text', 'Text-to-Speech', 'MCP Integration Usage',
       ],
     },
   ],

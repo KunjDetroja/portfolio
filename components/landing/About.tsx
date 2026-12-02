@@ -11,7 +11,7 @@ const skills = [
   {
     category: 'Backend & data',
     description: 'APIs, relational and document models, authentication, caching, and background processing.',
-    items: ['Node.js', 'Express', 'PostgreSQL', 'MySQL', 'MongoDB', 'Redis', 'Prisma', 'Drizzle', 'Sequelize'],
+    items: ['Python', 'FastAPI', 'Django / DRF', 'Node.js', 'Express', 'PostgreSQL', 'MySQL', 'MongoDB', 'Redis'],
     examples: [{ title: 'Rentra', href: '/projects/rentra' }, { title: 'Org-X', href: '/projects/organization-management-system' }],
   },
   {
@@ -22,9 +22,21 @@ const skills = [
   },
   {
     category: 'Integrations & quality',
-    description: 'Payments, real-time events, cloud storage, AI-assisted workflows, and automated tests.',
-    items: ['Socket.IO', 'Finix', 'Razorpay', 'AWS S3', 'Ollama', 'Jest', 'fast-check'],
+    description: 'Payments, real-time events, cloud storage, and automated tests.',
+    items: ['Socket.IO', 'Finix', 'Razorpay', 'AWS S3', 'Jest', 'fast-check'],
     examples: [{ title: 'Total Liquor', href: '/projects/total-liquor' }, { title: 'Winbid', href: '/projects/winbid-ai' }, { title: 'Org-X', href: '/projects/organization-management-system' }],
+  },
+  {
+    category: 'AI integration & retrieval',
+    description: 'LLM application integration and local RAG workflows: document chunking, embeddings, semantic retrieval, structured responses, and source citations.',
+    items: ['Ollama / Llama', 'RAG', 'Embeddings', 'pgvector', 'Semantic search', 'Structured outputs'],
+    examples: [{ title: 'Winbid', href: '/projects/winbid-ai' }],
+  },
+  {
+    category: 'Speech & media automation',
+    description: 'Python workflows for speech synthesis, timestamped Hindi/English transcription, and programmatic short-form video production.',
+    items: ['Sarvam AI', 'ElevenLabs', 'faster-whisper', 'Speech-to-text', 'Text-to-speech', 'FFmpeg'],
+    examples: [],
   },
 ];
 
@@ -45,14 +57,39 @@ export default function About() {
                     <li key={skill} className="rounded-md border bg-muted/20 px-2.5 py-1 text-sm text-secondary">{skill}</li>
                   ))}
                 </ul>
-                <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
+                {examples.length > 0 && <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
                   <span className="text-secondary">See the work:</span>
                   {examples.map(example => <Link key={example.href} href={example.href} className="underline underline-offset-4 hover:text-secondary">{example.title}</Link>)}
-                </div>
+                </div>}
               </dd>
             </div>
           ))}
         </dl>
+        <section aria-labelledby="ai-practice-heading" className="mt-10 rounded-xl border bg-muted/10 p-5 sm:p-6">
+          <h3 id="ai-practice-heading" className="text-xl font-semibold">AI in practice</h3>
+          <div className="mt-5 grid gap-6 sm:grid-cols-2">
+            <div>
+              <h4 className="font-medium">From requirements to proposal drafts</h4>
+              <p className="mt-2 text-sm leading-relaxed text-secondary">
+                At Winbid, I connected document processing and procurement context to Ollama/Llama generation,
+                with section improvements, progress updates, cancellation, and DOCX export.
+              </p>
+              <Link href="/projects/winbid-ai" className="mt-3 inline-block text-sm underline underline-offset-4">Explore Winbid</Link>
+            </div>
+            <div>
+              <h4 className="font-medium">From scripts and footage to narrated shorts</h4>
+              <p className="mt-2 text-sm leading-relaxed text-secondary">
+                In personal media workflows, I integrate Sarvam AI and ElevenLabs for narration, use faster-whisper
+                for timestamped transcription, and combine audio and visuals through Python and FFmpeg.
+                Preview frames and contact sheets help me check the output before final rendering.
+              </p>
+            </div>
+          </div>
+          <p className="mt-6 border-t pt-4 text-sm leading-relaxed text-secondary">
+            I use Claude and Codex with existing MCP integrations, including Plane and Sentry, to bring project
+            and issue context into development. I review generated changes and check behavior before shipping.
+          </p>
+        </section>
         <p className="mt-6 border-t pt-4 text-sm text-secondary">
           Freelance work: <Link href="/projects/runner-spikes" className="text-foreground underline underline-offset-4">Runner Spikes</Link>,
           a footwear storefront with checkout and fulfillment workflows.

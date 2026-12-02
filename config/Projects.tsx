@@ -1101,7 +1101,7 @@ contribution: "I built the storefront and backend for this freelance project, in
 
   {
     "title": "Winbid",
-    "description": "A procurement platform with AI-assisted proposal tools.",
+    "description": "A procurement platform connecting requirement documents with Ollama/Llama-powered proposal generation.",
     "image": "/project/winbid-cover-ai.webp",
     "technologies": [
       {
@@ -1136,7 +1136,7 @@ contribution: "I built the storefront and backend for this freelance project, in
     "status": "in-progress",
     "featured": false,
     "isPublished": true,
-    "contribution": "Contributed to opportunity discovery, proposal workflows, backend APIs and the React interface.",
+    "contribution": "Connected React interfaces and Express APIs to document processing, Ollama/Llama generation, progress updates and DOCX export.",
     "content": [
       { "type": "heading", "level": 2, "text": "About the project" },
       { "type": "paragraph", "text": "Winbid is a procurement platform that helps teams discover opportunities and prepare proposals. It combines opportunity information, requirement documents and AI-assisted drafting in one workspace, where users can review proposal sections and export a formatted document." },
@@ -1149,10 +1149,14 @@ contribution: "I built the storefront and backend for this freelance project, in
         "type": "list",
         "items": [
           "Developed React interfaces and backend APIs for procurement discovery and proposal preparation.",
-          "Contributed to document processing and AI-assisted proposal generation.",
+          "Integrated Ollama/Llama chat calls with system/user prompts and procurement context for staged proposal generation and section improvements.",
           "Implemented progress updates, cancellation and document-export features."
         ]
-      }
+      },
+      { "type": "heading", "level": 2, "text": "Generation workflow" },
+      { "type": "paragraph", "text": "The workflow connects parsed requirement documents and procurement context to scope, solution and proposal-generation stages. Users can improve individual sections, follow progress, cancel work and export a formatted DOCX document." },
+      { "type": "heading", "level": 2, "text": "Technical Implementation" },
+      { "type": "paragraph", "text": "React interfaces call Express services backed by MongoDB. The generation service calls the Ollama chat API with system and user prompts and configurable model settings. Progress and cancellation connect long-running generation work back to the interface. This is LLM application integration rather than model training." }
     ]
   },
 ];
